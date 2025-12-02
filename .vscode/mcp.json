@@ -1,0 +1,18 @@
+{
+	"servers": {
+		"taskserver": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"mcpserver\\mcpserver.csproj"
+			]
+		},
+		"timeserver": {
+			"type": "http",
+			"url": "http://localhost:5000"
+		}
+	},
+	"inputs": []
+}
